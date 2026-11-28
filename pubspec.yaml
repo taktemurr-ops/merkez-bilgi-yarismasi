@@ -13,84 +13,84 @@ dependencies:
   studio_core:
     git:
       url: https://github.com/taktemurr-ops/studio-core
-      ref: 26f8d9cfba86ce95784b7c14fd0d092542169c76
+      ref: ce302f89b16086124bb2d91c75d0b2365e851239
   # Merkezdeki oyunlar (her biri kendi deposunda)
   oyun_genel_kultur:
     git:
       url: https://github.com/taktemurr-ops/oyun-genel-kultur
-      ref: cefce05f14465c13424cd92bb2364e6bbe9f3d07
+      ref: bb2ae91f3f9a0629459921a3c02866e366b5f643
   oyun_hangisi_daha:
     git:
       url: https://github.com/taktemurr-ops/oyun-hangisi-daha
-      ref: 70b90449fbd0b4bb843142e9c087cff7fa163d19
+      ref: 3c6730c89fe67f4aa1de4bb163e2ed5bc0badfed
   oyun_dogru_mu_uydurma_mi:
     git:
       url: https://github.com/taktemurr-ops/oyun-dogru-mu-uydurma-mi
-      ref: 837d23e0b1141a3252ded8094dcb9f25f445848c
+      ref: bffff73a791aade5b482bf4138c9a8cb006b23f4
   oyun_tahmin_ustasi:
     git:
       url: https://github.com/taktemurr-ops/oyun-tahmin-ustasi
-      ref: fd1a5650dd45f1ec74ab10046e6380b5058ce7ec
+      ref: 7732155a0130c2b262f568ebeb821436171a7006
   oyun_sirala_bakalim:
     git:
       url: https://github.com/taktemurr-ops/oyun-sirala-bakalim
-      ref: d5d3d202752debcf9485be4effd07d47dd9e91d1
+      ref: 2e22fac686fc369f5f56fc7f95f07ac12c9b0c42
   oyun_bilgi_duellosu:
     git:
       url: https://github.com/taktemurr-ops/oyun-bilgi-duellosu
-      ref: db9e092909124f9ba7cd5947cc6f7522888adbe2
+      ref: 17ac05d653df54f7d74401e550905b217d89c4bf
   oyun_dunya_haritasi_yerlestirme:
     git:
       url: https://github.com/taktemurr-ops/oyun-dunya-haritasi-yerlestirme
-      ref: 421068f80b8f9fad3b22fc0789728a8eeb687ff6
+      ref: b64d44c078a12c3cbd3c145e03b0d6c7d52b34d9
   oyun_turkiye_illeri_ve_plakalar:
     git:
       url: https://github.com/taktemurr-ops/oyun-turkiye-illeri-ve-plakalar
-      ref: ddd34ebcc5e1cbe441ad1ce01fc098e34cbbc4f1
+      ref: d49cc0f6b165d4912336212402fd39bc41bcb547
   oyun_tarih_ve_tarihler:
     git:
       url: https://github.com/taktemurr-ops/oyun-tarih-ve-tarihler
-      ref: 362d9fcbfa80c08049cf7c03594c13dadf3c8533
+      ref: ed48073559203a9264e57742f85d75f0f609dac5
   oyun_dunya_mutfagi:
     git:
       url: https://github.com/taktemurr-ops/oyun-dunya-mutfagi
-      ref: 0a3ed12656fa1fd38043874d3214d43e1c8eddad
+      ref: 85372615e416d934f26c3f2ef291c524f71e11dc
   oyun_elementler_ve_bilim:
     git:
       url: https://github.com/taktemurr-ops/oyun-elementler-ve-bilim
-      ref: d6675fb5311a5c14547bcbfd8b7ea9d8b0804024
+      ref: 3147089d1ab63aedf99407786fe3b77f7a211910
   oyun_sanat_ve_edebiyat:
     git:
       url: https://github.com/taktemurr-ops/oyun-sanat-ve-edebiyat
-      ref: 2c010da08c0a126e4496a9c267621552220e0970
+      ref: fb7287b8fea765244326cd8a4241eb3fa6e406d5
   oyun_uzay_ve_astronomi:
     git:
       url: https://github.com/taktemurr-ops/oyun-uzay-ve-astronomi
-      ref: 00b0723da9c55462a43335c46021e4623bd0e3de
+      ref: 0fa993b622a064e4baec541e5a0d19cdd4c62639
   oyun_hayvanlar_ve_doga:
     git:
       url: https://github.com/taktemurr-ops/oyun-hayvanlar-ve-doga
-      ref: 525c0db47078f8a6baebba85a30a90b3f82c3c1a
+      ref: 9d28ebda6a67dd88716859f0382fa6698c7c87be
   oyun_spor_bilgisi:
     git:
       url: https://github.com/taktemurr-ops/oyun-spor-bilgisi
-      ref: a75927d13a1b719fd39788e8e704a6325c9b4455
+      ref: ab966789aaaa8bb76977737d9490996f5cf42c3e
   oyun_aklimdan_tuttum:
     git:
       url: https://github.com/taktemurr-ops/oyun-aklimdan-tuttum
-      ref: 5119536e4e6919136acf9dd31a28df21627c4303
+      ref: dffc6533bbd96012f693ce06bda641ee89f7fa21
   oyun_halk_ne_dedi:
     git:
       url: https://github.com/taktemurr-ops/oyun-halk-ne-dedi
-      ref: 1f72744627ed21b2edf7e871b82885c5e6aa7de4
+      ref: 1efec75a3ecc9446f584dde14ca3c9ef2103e580
   oyun_bilgi_merdiveni:
     git:
       url: https://github.com/taktemurr-ops/oyun-bilgi-merdiveni
-      ref: 547bbedfcbe6d56e16e1f79e2366203488397662
+      ref: fb05b067c4908f7196f32a94363964887380035a
   oyun_ulke_silueti:
     git:
       url: https://github.com/taktemurr-ops/oyun-ulke-silueti
-      ref: 0bfbee9a5b698bf51567eddc5d6e169445e746fe
+      ref: 5c0fc338a0b7f0f4a9bcc54563ed10bf86b39cb8
   flutter_localizations:
     sdk: flutter
   flutter_riverpod: ^2.6.1
@@ -104,11 +104,11 @@ dependency_overrides:
   studio_core:
     git:
       url: https://github.com/taktemurr-ops/studio-core
-      ref: 26f8d9cfba86ce95784b7c14fd0d092542169c76
+      ref: ce302f89b16086124bb2d91c75d0b2365e851239
   bilgi_motoru:
     git:
       url: https://github.com/taktemurr-ops/bilgi-motoru
-      ref: 212086f11e42553f4c86e8913340a090b935c852
+      ref: 39ab5c04cc1f609bff4ed0a94b688ea93159d1cd
 
 dev_dependencies:
   flutter_test:
