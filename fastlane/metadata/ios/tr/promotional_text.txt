@@ -1,1 +1,1 @@
-19 bilgi oyunu: harita, iller, elementler, hayvanlar, tarih ve düello!
+Haritada ülke bul, plakadan ili tanı, olayları zaman çizelgesine diz. Her yanıttan sonra kısa bir açıklama çıkar; aynı telefonda iki kişi düello yapabilir.

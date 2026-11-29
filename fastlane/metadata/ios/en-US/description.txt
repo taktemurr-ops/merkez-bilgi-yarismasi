@@ -5,11 +5,11 @@ Knowledge Quiz brings 19 quiz games into one app. Find countries by tapping the 
 • Science and nature: Elements and Science, Animals and Nature, Space and Astronomy, Mind Reader Genie
 
 Highlights
-• 100,000 levels per game; every question is built from data and checked to have exactly one right answer.
-• Ten difficulty steps: relaxed early levels, expert challenges later.
-• 50:50, Skip and +Time helpers, plus a short explanation after every answer.
-• Daily and weekly levels, missions, achievements and 33 languages.
-• Plays offline on phones, tablets and the web.
-• No gambling, betting or 18+ content; suitable for all ages.
+• 100,000 levels per game. Questions are compiled from open data, and each one is checked to have exactly one right answer.
+• Ten steps from easy to hard: the first questions are a warm-up, the top steps are for the curious.
+• Stuck? Use 50:50, Skip or +Time.
+• Daily and weekly questions, missions and achievements; 33 languages.
+• Works offline on phones, tablets and the web.
+• No gambling, betting or 18+ content; fine for all ages.
 
-Purchases (such as removing ads) apply to every game in the app.
+Purchases such as ad removal cover every game in the app.
